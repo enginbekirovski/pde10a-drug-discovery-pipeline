@@ -1,0 +1,21 @@
+pandas>=2.0
+numpy>=1.24
+scipy>=1.10
+matplotlib>=3.7
+seaborn>=0.12
+networkx>=3.0
+pillow>=10.0
+rdkit>=2023.3
+joblib>=1.3
+
+# The published model was serialized with scikit-learn 1.6.1.
+scikit-learn==1.6.1
+xgboost>=2.0
+lightgbm>=4.0
+lazypredict
+optuna>=3.0
+
+# ChEMBL download (CODE1)
+chembl_webresource_client
+
+# External programs, install separately: AutoDock Vina (vina) and Open Babel

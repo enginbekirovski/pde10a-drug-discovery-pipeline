@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Generated at run time inside pipeline/ (figures/ is tracked)
+pipeline/*.png
+pipeline/*.csv
+pipeline/*.sdf
+pipeline/*.pkl
+pipeline/docking_*/
+pipeline/pde10a_screen/
+
+# Models and data are distributed separately
+*.pkl
+*.joblib
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
